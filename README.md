@@ -1,9 +1,6 @@
 # empresa_plasticos
-Compendio de diferentes opciones de páginas web con una misma propuesta de diseño estructural.
 
-# empresa_plasticos
-
-Compendio de diferentes opciones de páginas web con una misma propuesta de diseño estructural[cite: 7].
+Compendio de diferentes opciones de páginas web con una misma propuesta de diseño estructural creada por el prompt de diferentes autores.
 
 ## Versiones disponibles (GitHub Pages)
 
