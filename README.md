@@ -1,2 +1,13 @@
-# empresa_plasticos
-Compendio de diferentes opciones de páginas web con una misma propuesta de diseño estructural.
+# Propuestas web para empresa de plásticos
+Compendio de diferentes versiones de una misma página web con una sola propuesta de diseño estructural.
+(Realizada cada una por diferente autor)
+
+## Versiones disponibles 
+
+Haz clic en cada enlace para abrir la versión correspondiente:
+
+* **[Versión Byb (`vr_byb`)](https://laurubinet.github.io/empresa_plasticos/vr_byb/public_html/)** 
+* **[Versión Iga (`vr_iga`)](https://laurubinet.github.io/empresa_plasticos/vr_iga/)** 
+* **[Versión Le (`vr_le`)](https://laurubinet.github.io/empresa_plasticos/vr_le/)** 
+
+_Proyecto de capacitación tecnológica y vinculacion empresarial por LauRubinet y un grupo de jóvenes entuciastas_ 
