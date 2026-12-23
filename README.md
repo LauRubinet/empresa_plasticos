@@ -1,6 +1,7 @@
 # Propuestas web para empresa de plásticos
 Compendio de diferentes versiones de una misma página web con una sola propuesta de diseño estructural.
-(Realizada cada una por diferente autor)
+(Realizada cada una por diferente autor
+autor 2: Ian Gabriel)
 
 ## Versiones disponibles 
 
