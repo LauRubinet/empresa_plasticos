@@ -11,6 +11,7 @@ Haz clic en cada enlace para abrir la versión correspondiente:
 
 * **[Versión Byb (`vr_byb`)](https://laurubinet.github.io/empresa_plasticos/vr_byb/public_html/)** 
 * **[Versión Iga (`vr_iga`)](https://laurubinet.github.io/empresa_plasticos/vr_iga/)** 
-* **[Versión Le (`vr_le`)](https://laurubinet.github.io/empresa_plasticos/vr_le/)** 
+* **[Versión Le (`vr_le`)](https://laurubinet.github.io/empresa_plasticos/vr_le/)**
+* **[Versión Darh (`vr_darh`)](https://laurubinet.github.io/empresa_plasticos/vr_darh/)** 
 
 _Proyecto de capacitación tecnológica y vinculacion empresarial por LauRubinet y un grupo de jóvenes entuciastas_ 
