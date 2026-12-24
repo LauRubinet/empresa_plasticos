@@ -2,6 +2,9 @@
 Compendio de diferentes versiones de una misma página web con una sola propuesta de diseño estructural.
 (Realizada cada una por diferente autor)
 
+### Integrantes
+Autor 2: Ian Gabriel _ CDMX
+
 ## Versiones disponibles 
 
 Haz clic en cada enlace para abrir la versión correspondiente:
