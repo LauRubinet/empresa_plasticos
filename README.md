@@ -3,6 +3,7 @@ Compendio de diferentes versiones de una misma página web con una sola propuest
 (Realizada cada una por diferente autor)
 
 ### Integrantes
+Autora 1: ig:@Brenda_Franco28
 Autor 2: Ian Gabriel _ CDMX
 
 ## Versiones disponibles 
