@@ -3,11 +3,11 @@ Compendio de diferentes versiones de una misma página web con una sola propuest
 (Realizada cada una por diferente autor)
 
 ### Integrantes
-Autora 1: ig:@Brenda_Franco28
+Autora 1: ig:@Brenda_Franco28 <br>
+Autor 2: Ian Gabriel _ CDMX <br>
+Autor 3: Leonardo _ CDMX <br>
+Autor 4: Dominik y Diego _CDMX <br>
 
-Autor 2: Ian Gabriel _ CDMX
-
-Autor 3: Leonardo _ CDMX
 ## Versiones disponibles 
 
 Haz clic en cada enlace para abrir la versión correspondiente:
