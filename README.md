@@ -4,8 +4,10 @@ Compendio de diferentes versiones de una misma página web con una sola propuest
 
 ### Integrantes
 Autora 1: ig:@Brenda_Franco28
+
 Autor 2: Ian Gabriel _ CDMX
 
+Autor 3: Leonardo _ CDMX
 ## Versiones disponibles 
 
 Haz clic en cada enlace para abrir la versión correspondiente:
